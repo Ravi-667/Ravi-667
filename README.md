@@ -277,13 +277,17 @@ and persistent conversation memory.
 <!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
 
 
+
 ## Contribution Activity
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Ravi-667&theme=github-dark&hide_border=true&area=true)](https://github.com/Ravi-667)
+<a href="https://github.com/Ravi-667">
+  <img width="100%" src="https://ghchart.rshah.org/1F6FEB/Ravi-667" alt="GitHub Contribution Graph"/>
+</a>
 
 </div>
+
 
 
 ---
